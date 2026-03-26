@@ -1,0 +1,32 @@
+{
+    "name": "vicistack/vicidial-realtime-agent-dashboard",
+    "description": "VICIdial Real-Time Agent Dashboard Customization Guide",
+    "type": "library",
+    "license": "MIT",
+    "keywords": [
+        "vicidial",
+        "asterisk",
+        "call-center",
+        "voip",
+        "predictive-dialer",
+        "vicidial",
+        "realtime",
+        "agent",
+        "dashboard"
+    ],
+    "homepage": "https://vicistack.com/blog/vicidial-realtime-agent-dashboard/",
+    "authors": [
+        {
+            "name": "ViciStack",
+            "homepage": "https://vicistack.com"
+        }
+    ],
+    "require": {
+        "php": ">=7.4"
+    },
+    "autoload": {
+        "psr-4": {
+            "ViciStack\\VicidialRealtimeAgentDashboard\\": "src/"
+        }
+    }
+}
